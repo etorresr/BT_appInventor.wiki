@@ -31,14 +31,11 @@ void loop() {
 if (SerialBT.available()) {
     
     char incomingChar1 = SerialBT.read();
-    
     if (incomingChar1!= '\n'){
-      message1 += String(incomingChar1);
-      
+      message1 += String(incomingChar1); 
     }
     else{
-      men=true;
-      
+      men=true; 
     }
   }
   if (men){
