@@ -2,7 +2,7 @@ Welcome to the BT_appInventor wiki!
 
 # El sistema está basado en dos etapas
 
-ESP32
+[ESP32](https://github.com/etorresr/BT_appInventor/wiki/ESP32)
 
 AppInventor
 
