@@ -8,4 +8,9 @@ Dentro del entorno se selecciona un nuevo proyecto en el que se define el tamañ
 En este primer ejercicio vamos a colocar en orden descendente un elemento a la vez. Como se muestra en la imagen anterior. Cada elemento se localiza en los menus de la izquierda siguientes:
 ![fig5_4](https://user-images.githubusercontent.com/49214324/168700287-6cc16eef-94c3-4baa-961f-aeb263bc6f23.png)
 
+Una vez terminada la parte gráfica de la interfaz se da click en el botón Blocks, que se encuentra en la parte superior derecha de la página.
+![fig6](https://user-images.githubusercontent.com/49214324/168700977-a683fdcc-d9fe-4a7f-82eb-499ad88c053d.png)
+
+La imagen muestra el nuevo entorno para asociar a cada objeto una acción. La imagen muestra con colores el lugar donde puede ser ubicado cada bloque en la sección de la izquierda llamada "Blocks". Siga el diagrama propuesto y al terminar de hacer las uniones de los bloques mostrados, podrá verificar su funcionalidad al hacer click en el menú "Connect" y la opción "AI Companion". (Para ello, debe descargar primero en su teléfono Android la app MIT AI2 Companion)
+![fig7](https://user-images.githubusercontent.com/49214324/168701558-d88b1a70-7d4c-4789-9df8-a37d12fe516b.png)
 
