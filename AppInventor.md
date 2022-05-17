@@ -13,4 +13,6 @@ Una vez terminada la parte gráfica de la interfaz se da click en el botón Bloc
 
 La imagen muestra el nuevo entorno para asociar a cada objeto una acción. La imagen muestra con colores el lugar donde puede ser ubicado cada bloque en la sección de la izquierda llamada "Blocks". Siga el diagrama propuesto y al terminar de hacer las uniones de los bloques mostrados, podrá verificar su funcionalidad al hacer click en el menú "Connect" y la opción "AI Companion". (Para ello, debe descargar primero en su teléfono Android la app MIT AI2 Companion)
 ![fig7](https://user-images.githubusercontent.com/49214324/168701558-d88b1a70-7d4c-4789-9df8-a37d12fe516b.png)
-
+Por último, se debe tener ya descargado el código descrito en la sección ESP32 en su dispositivo y activar el monitor serial a 115200 baudios. primero deberá vincular el dispositivo a través del botón "BT_conectividad", donde mostrará todos los dispositivos Bluetooth vinculados. Seleccione el suyo con el nombre propuesto en su IDE de arduino. Enseguida, podrá presionar el mensaje y se enviará la cadena de caracteres descrita en el siguiente bloque
+![fig8](https://user-images.githubusercontent.com/49214324/168702459-a4cf25cd-c434-48f8-a773-b1603f504320.png)
+Observe que en un bloque lleva un "\n" que indica al ESP32 que es el final de la cadena a transmitir
