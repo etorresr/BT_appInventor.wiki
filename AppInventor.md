@@ -16,4 +16,4 @@ La imagen muestra el nuevo entorno para asociar a cada objeto una acción. La im
 Por último, se debe tener ya descargado el código descrito en la sección ESP32 en su dispositivo y activar el monitor serial a 115200 baudios. primero deberá vincular el dispositivo a través del botón "BT_conectividad", donde mostrará todos los dispositivos Bluetooth vinculados. Seleccione el suyo con el nombre propuesto en su IDE de arduino. Enseguida, podrá presionar el mensaje y se enviará la cadena de caracteres descrita en el siguiente bloque
 ![fig8](https://user-images.githubusercontent.com/49214324/168702459-a4cf25cd-c434-48f8-a773-b1603f504320.png)
 
-Observe que en un bloque lleva un "\n" que indica al ESP32 que es el final de la cadena a transmitir. En el otro es sólo para que aparezca el mensaje enviado en la aplicación.
+Observe que en un bloque lleva un "\n" que indica al ESP32 que es el final de la cadena a transmitir. En el otro, es para que aparezca el mensaje enviado en la aplicación.
