@@ -12,7 +12,7 @@ BluetoothSerial SerialBT;
 Se llama a la librería Bluetooth dentro del IDE de Arduino para el manejo de las cadenas de datos
 La segunda línea permite usar lo elementos de la librería BluetoothSerial con el acrónimo SerialBT.
 
-###Inicialización
+### Inicialización
 
 ```C
 void setup() {
@@ -24,7 +24,7 @@ Serial.println("The device started, now you can pair it with bluetooth!");
 
 Se define la velocidad del puerto serial para fines de debugeo. Se define el nombre que se le va a asignar al dispositivo, para que al momento de buscarlo con un teléfono con Android, despliegue este nombre o etiqueta. Se envía un mensaje a través de UART para mostrar que la inicialización a terminado correctamente.
 
-###Bucle
+### Bucle
 
 ```C
 void loop() {
